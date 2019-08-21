@@ -10,7 +10,7 @@
 
 # Documentation
 
-All documentation can be found at http://fastd.readthedocs.org/
+All documentation can be found at https://fastd.readthedocs.io/
 
 See also: [[Benchmarks]]
 
