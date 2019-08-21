@@ -1,20 +1,3 @@
-# Changelogs
-
-The current version of fastd is v18. Changelogs for versions older than v15 are in German only, if you are interested in English versions
-just drop me a mail or open an issue.
-
-* [fastd v18](http://fastd.readthedocs.org/en/v18/releases/v18.html)
-* [fastd v17](http://fastd.readthedocs.org/en/v17/releases/v17.html)
-* [fastd v16](http://fastd.readthedocs.org/en/v16/releases/v16.html)
-* [fastd v15](http://fastd.readthedocs.org/en/v15/releases/v15.html)
-* [fastd v14](https://lists.asta.uni-luebeck.de/pipermail/freifunk.luebeck-devel/Week-of-Mon-20140630/000282.html)
-* [fastd v13](https://lists.asta.uni-luebeck.de/pipermail/freifunk.luebeck-devel/Week-of-Mon-20140623/000276.html)
-* [fastd v12](https://lists.asta.uni-luebeck.de/pipermail/freifunk.luebeck-devel/Week-of-Mon-20140310/000163.html)
-* [fastd v11](https://lists.asta.uni-luebeck.de/pipermail/freifunk.luebeck-devel/Week-of-Mon-20131223/000125.html)
-* [fastd v10](https://lists.asta.uni-luebeck.de/pipermail/freifunk.luebeck-devel/Week-of-Mon-20131007/000119.html)
-* [fastd v9](https://lists.asta.uni-luebeck.de/pipermail/freifunk.luebeck-devel/Week-of-Mon-20130902/000111.html)
-* [fastd v8](https://lists.asta.uni-luebeck.de/pipermail/freifunk.luebeck-devel/Week-of-Mon-20130304/000022.html)
-
 # Design rationale
 
 * Very small binary (about 100KB on OpenWRT in the default configuration, including all dependencies besides libc)
