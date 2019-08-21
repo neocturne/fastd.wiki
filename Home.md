@@ -16,7 +16,7 @@ See also: [[Benchmarks]]
 
 # Binary repositories
 
-* Debian: available in current _testing_ and _jessie-backports_
+* Debian: available in the main repository since Debian Stretch
 * Arch: _fastd_ in the AUR
 * OpenWrt/LEDE: Available in the _packages_ repository at https://github.com/openwrt/packages
 * OpenSUSE:
