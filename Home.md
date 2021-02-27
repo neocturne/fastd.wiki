@@ -1,6 +1,6 @@
 # Design rationale
 
-* Very small binary (about 100KB on OpenWRT in the default configuration, including all dependencies besides libc)
+* Very small binary (about 100KB on OpenWrt in the default configuration, including all dependencies besides libc)
 * Exchangable crypto methods
 * Transport over UDP for simple usage behind NAT
 * Can run in 1:1 and 1:n scenarios
