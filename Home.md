@@ -16,8 +16,8 @@ See also: [[Benchmarks]]
 
 # Binary repositories
 
-* Debian: available in the main repository since Debian Stretch
-* Arch: _fastd_ in the AUR
+* Debian: Available in the main repository since Debian Stretch
+* Arch: Available in the in the community repository
 * OpenWrt/LEDE: Available in the _packages_ repository at https://github.com/openwrt/packages
 * OpenSUSE:
   * http://software.opensuse.org/package/libuecc
